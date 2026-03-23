@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cricket Ticket Booking</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f2f2f2;
+        margin: 0;
+    }
+
+    header {
+        background: green;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .container {
+        width: 80%;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+    }
+
+    label {
+        font-weight: bold;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0 15px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        background: green;
+        color: white;
+        padding: 10px;
+        border: none;
+        width: 100%;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: darkgreen;
+    }
+
+    footer {
+        text-align: center;
+        padding: 10px;
+        background: #333;
+        color: white;
+        margin-top: 20px;
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🏏 Cricket Ticket Booking</h1>
+</header>
+
+<div class="container">
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Match:</label>
+        <select>
+            <option>India vs Australia</option>
+            <option>India vs Pakistan</option>
+            <option>Chennai Super Kings vs Mumbai Indians</option>
+        </select>
+
+        <label>Stadium:</label>
+        <select>
+            <option>Chepauk Stadium</option>
+            <option>Wankhede Stadium</option>
+            <option>Eden Gardens</option>
+        </select>
+
+        <label>Number of Tickets:</label>
+        <input type="number" min="1" max="10">
+
+        <label>Date:</label>
+        <input type="date">
+
+        <button type="submit">Book Ticket</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 Cricket Booking System</p>
+</footer>
+
+</body>
+</html>
